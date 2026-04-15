@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matab Hakeem Ghulam Hasan — Hijama & Unani Medicine, Gujranwala</title>
+  <meta name="description" content="Authentic Hijama cupping therapy and Unani medicine in Gujranwala. Six decades of generational healing wisdom." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:          #FFFFFF;
+      --bg-alt:      #F9F9F9;
+      --green:       #1B4D3E;
+      --green-mid:   #2E7D62;
+      --sage:        #8A9A5B;
+      --gold:        #D4AF37;
+      --gold-warm:   #C19A6B;
+      --text:        #2D2D2D;
+      --muted:       #6B7280;
+      --border:      #E5E7EB;
+      --shadow-sm:   0 2px 8px rgba(0,0,0,0.06);
+      --shadow:      0 4px 16px rgba(0,0,0,0.08);
+      --shadow-lg:   0 12px 40px rgba(0,0,0,0.12);
+      --r:           12px;
+      --r-lg:        20px;
+      --r-pill:      999px;
+      --serif:       'Playfair Display', Georgia, serif;
+      --sans:        'Inter', system-ui, sans-serif;
+      --urdu:        'Noto Nastaliq Urdu', serif;
+      --ease:        0.22s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.ur { font-family: var(--urdu); direction: rtl; text-align: right; }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 88px 0; }
+
+    .label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--sage);
+      background: rgba(138,154,91,0.12);
+      padding: 5px 14px;
+      border-radius: var(--r-pill);
+      margin-bottom: 18px;
+    }
+    .ur .label { font-size: 13px; letter-spacing: 0; font-family: var(--urdu); }
+
+    h2.title {
+      font-family: var(--serif);
+      font-size: clamp(26px, 3.8vw, 42px);
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .ur h2.title { font-family: var(--urdu); }
+
+    p.sub {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 540px;
+    }
+    .ur p.sub { font-family: var(--urdu); font-size: 17px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 26px;
+      border-radius: var(--r-pill);
+      font-size: 14px; font-weight: 600;
+      border: none; cursor: pointer;
+      transition: var(--ease);
+      white-space: nowrap;
+    }
+    .ur .btn { font-family: var(--urdu); font-size: 16px; }
+    .btn-primary { background: var(--green); color: #fff; }
+    .btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: var(--shadow); }
+    .btn-outline { background: transparent; color: var(--green); border: 2px solid var(--green); }
+    .btn-outline:hover { background: var(--green); color: #fff; transform: translateY(-2px); }
+    .btn-gold { background: var(--gold); color: var(--green); font-weight: 700; }
+    .btn-gold:hover { background: #c9a430; transform: translateY(-2px); box-shadow: var(--shadow); }
+
+    /* ── HEADER ── */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .hdr {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 70px; gap: 20px;
+    }
+    .logo { display: flex; flex-direction: column; line-height: 1.15; }
+    .logo-en { font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--green); }
+    .logo-ur { font-family: var(--urdu); font-size: 15px; color: var(--gold-warm); }
+
+    nav { display: flex; align-items: center; gap: 28px; }
+    nav a {
+      font-size: 14px; font-weight: 500; color: var(--text);
+      transition: color var(--ease); position: relative;
+    }
+    nav a::after {
+      content: ''; position: absolute; bottom: -3px; left: 0; right: 0;
+      height: 2px; background: var(--green);
+      transform: scaleX(0); transition: transform var(--ease);
+    }
+    nav a:hover { color: var(--green); }
+    nav a:hover::after { transform: scaleX(1); }
+    .ur nav a { font-family: var(--urdu); font-size: 15px; }
+
+    .hdr-right { display: flex; align-items: center; gap: 10px; }
+    .lang-btn {
+      display: flex; align-items: center; gap: 6px;
+      background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: var(--r-pill); padding: 6px 14px;
+      font-size: 13px; font-weight: 600; color: var(--green);
+      cursor: pointer; transition: var(--ease);
+    }
+    .lang-btn:hover { background: var(--green); color: #fff; border-color: var(--green); }
+
+    .burger { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
+    .burger span { display: block; width: 22px; height: 2px; background: var(--green); margin: 5px 0; border-radius: 2px; }
+
+    /* ── MOBILE NAV ── */
+    .mnav-overlay {
+      display: none; position: fixed; inset: 0;
+      background: rgba(0,0,0,0.45); z-index: 200;
+    }
+    .mnav-overlay.open { display: flex; }
+    .mnav-panel {
+      background: #fff; width: 260px; height: 100%;
+      padding: 28px 20px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .ur .mnav-panel { margin-right: auto; }
+    .mnav-panel a {
+      padding: 11px 14px; border-radius: 8px;
+      font-size: 15px; font-weight: 500; color: var(--text);
+      transition: var(--ease);
+    }
+    .mnav-panel a:hover { background: var(--bg-alt); color: var(--green); }
+    .ur .mnav-panel a { font-family: var(--urdu); font-size: 16px; }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 96px 0 72px;
+      background: linear-gradient(140deg, #f0f7f4 0%, #ffffff 55%, #fdf9f0 100%);
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute;
+      width: 600px; height: 600px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(27,77,62,0.05) 0%, transparent 70%);
+      top: -150px; right: -150px;
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 64px; align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(212,175,55,0.1);
+      border: 1px solid rgba(212,175,55,0.28);
+      border-radius: var(--r-pill); padding: 6px 16px;
+      font-size: 13px; font-weight: 600; color: var(--gold-warm);
+      margin-bottom: 22px;
+    }
+    .ur .hero-badge { font-family: var(--urdu); font-size: 15px; }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 4.8vw, 56px);
+      font-weight: 700; color: var(--green);
+      line-height: 1.15; margin-bottom: 20px;
+    }
+    .hero h1 em { font-style: italic; color: var(--gold-warm); }
+    .ur .hero h1 { font-family: var(--urdu); }
+    .hero p {
+      font-size: 17px; color: var(--muted);
+      line-height: 1.8; margin-bottom: 34px; max-width: 460px;
+    }
+    .ur .hero p { font-family: var(--urdu); }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+
+    /* Hero visual — card stack */
+    .hero-visual { display: flex; justify-content: center; align-items: center; }
+    .card-stack { position: relative; width: 340px; height: 380px; }
+    .hcard {
+      position: absolute; background: #fff;
+      border-radius: var(--r); box-shadow: var(--shadow);
+      padding: 24px;
+    }
+    .hcard-back {
+      width: 250px; top: 16px; left: 16px; z-index: 1;
+      background: var(--bg-alt); transform: rotate(-4deg);
+    }
+    .hcard-main {
+      width: 270px; top: 44px; left: 36px; z-index: 2;
+      border-top: 4px solid var(--green);
+    }
+    .hcard-float {
+      width: 190px; bottom: 16px; right: 0; z-index: 3;
+      background: var(--green); color: #fff;
+    }
+    .ci { /* card icon */
+      width: 42px; height: 42px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; margin-bottom: 12px;
+      background: rgba(27,77,62,0.1);
+    }
+    .hcard-float .ci { background: rgba(255,255,255,0.18); }
+    .ct { font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+    .cs { font-size: 12px; color: var(--muted); }
+    .hcard-float .cs { color: rgba(255,255,255,0.72); }
+    .cn { font-family: var(--serif); font-size: 28px; font-weight: 700; color: var(--gold); }
+    .stag {
+      display: inline-block; font-size: 11px; font-weight: 600;
+      background: rgba(138,154,91,0.15); color: var(--sage);
+      padding: 3px 10px; border-radius: var(--r-pill); margin-top: 12px; margin-right: 4px;
+    }
+
+    /* ── STATS ── */
+    .stats { background: var(--green); padding: 44px 0; }
+    .stats-grid {
+      display: grid; grid-template-columns: repeat(4,1fr);
+      gap: 20px; text-align: center;
+    }
+    .snum {
+      font-family: var(--serif); font-size: 38px; font-weight: 700;
+      color: var(--gold); display: block; line-height: 1;
+    }
+    .slbl {
+      font-size: 13px; color: rgba(255,255,255,0.72);
+      margin-top: 6px; display: block;
+    }
+    .ur .slbl { font-family: var(--urdu); font-size: 15px; }
+
+    /* ── SERVICES ── */
+    .services { background: var(--bg-alt); }
+    .sec-hd { text-align: center; margin-bottom: 52px; }
+    .sec-hd p.sub { margin: 0 auto; }
+    .svc-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 26px; }
+    .svc-card {
+      background: #fff; border-radius: var(--r);
+      padding: 34px 26px; box-shadow: var(--shadow-sm);
+      border-bottom: 3px solid transparent;
+      transition: var(--ease); cursor: default;
+    }
+    .svc-card:hover {
+      transform: translateY(-6px); box-shadow: var(--shadow);
+      border-bottom-color: var(--green);
+    }
+    .svc-icon {
+      width: 58px; height: 58px; border-radius: 14px;
+      background: linear-gradient(135deg,rgba(27,77,62,0.09),rgba(138,154,91,0.14));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px; margin-bottom: 18px;
+    }
+    .svc-card h3 {
+      font-family: var(--serif); font-size: 19px;
+      color: var(--green); margin-bottom: 10px;
+    }
+    .ur .svc-card h3 { font-family: var(--urdu); }
+    .svc-card p { font-size: 14px; color: var(--muted); line-height: 1.72; margin-bottom: 18px; }
+    .ur .svc-card p { font-family: var(--urdu); font-size: 15px; }
+    .stag-green {
+      display: inline-block; font-size: 11px; font-weight: 600;
+      background: rgba(27,77,62,0.08); color: var(--green);
+      padding: 4px 12px; border-radius: var(--r-pill);
+    }
+    .ur .stag-green { font-family: var(--urdu); font-size: 13px; }
+
+    /* ── PILLARS ── */
+    .pillars-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+    .pillars-cards {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 20px;
+    }
+    .pillar {
+      background: var(--bg-alt); border-radius: var(--r);
+      padding: 22px; border-left: 3px solid var(--sage);
+      transition: var(--ease);
+    }
+    .ur .pillar { border-left: none; border-right: 3px solid var(--sage); }
+    .pillar:hover { background: rgba(27,77,62,0.04); border-left-color: var(--green); }
+    .ur .pillar:hover { border-right-color: var(--green); }
+    .pillar-ico { font-size: 22px; margin-bottom: 10px; }
+    .pillar h4 { font-weight: 600; font-size: 14px; color: var(--green); margin-bottom: 6px; }
+    .pillar p { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .ur .pillar h4, .ur .pillar p { font-family: var(--urdu); font-size: 14px; }
+
+    /* Pillars right panel */
+    .pillars-panel {
+      background: linear-gradient(145deg, var(--green) 0%, #2a6b52 100%);
+      border-radius: var(--r-lg); padding: 44px 36px; color: #fff;
+      position: relative; overflow: hidden;
+    }
+    .pillars-panel::before {
+      content: '❋'; position: absolute;
+      top: -40px; right: -30px;
+      font-size: 180px; color: rgba(255,255,255,0.04); line-height: 1;
+    }
+    .pp-title { font-family: var(--serif); font-size: 26px; margin-bottom: 6px; }
+    .ur .pp-title { font-family: var(--urdu); }
+    .pp-sub { font-size: 13px; color: rgba(255,255,255,0.68); margin-bottom: 28px; }
+    .ur .pp-sub { font-family: var(--urdu); font-size: 15px; }
+    .hbadge {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 10px; padding: 14px 18px;
+      margin-bottom: 12px; display: flex; align-items: center; gap: 14px;
+    }
+    .hbadge-ico { font-size: 26px; flex-shrink: 0; }
+    .hbadge-txt strong { display: block; font-size: 15px; margin-bottom: 2px; }
+    .hbadge-txt span { font-size: 13px; color: rgba(255,255,255,0.65); }
+    .ur .hbadge-txt strong, .ur .hbadge-txt span { font-family: var(--urdu); }
+
+    /* ── PROCESS ── */
+    .process { background: var(--bg-alt); }
+    .steps {
+      display: grid; grid-template-columns: repeat(4,1fr);
+      gap: 28px; position: relative; margin-top: 52px;
+    }
+    .steps::before {
+      content: ''; position: absolute;
+      top: 34px; left: 12.5%; width: 75%; height: 2px;
+      background: linear-gradient(to right, var(--sage), var(--green));
+    }
+    .step { text-align: center; position: relative; z-index: 1; }
+    .step-num {
+      width: 68px; height: 68px; margin: 0 auto 18px;
+      background: var(--green); color: #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--serif); font-size: 22px; font-weight: 700;
+      border: 4px solid #fff; box-shadow: 0 0 0 3px var(--sage);
+    }
+    .step h4 { font-weight: 600; font-size: 15px; color: var(--green); margin-bottom: 8px; }
+    .step p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+    .ur .step h4, .ur .step p { font-family: var(--urdu); font-size: 14px; }
+
+    /* ── ABOUT ── */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+    .about-vis {
+      background: linear-gradient(135deg,#e6f3ee,#f4f9f6);
+      border-radius: var(--r-lg); height: 420px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 86px; position: relative; overflow: hidden;
+    }
+    .about-vis::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(135deg,rgba(27,77,62,0.06) 0%,transparent 60%);
+    }
+    .about-float {
+      position: absolute; bottom: -18px; right: 28px;
+      background: #fff; border-radius: var(--r);
+      padding: 14px 18px; box-shadow: var(--shadow);
+      display: flex; align-items: center; gap: 12px;
+    }
+    .ur .about-float { left: 28px; right: auto; }
+    .af-num { font-family: var(--serif); font-size: 30px; font-weight: 700; color: var(--gold); line-height: 1; }
+    .af-lbl { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .af-lbl strong { display: block; font-size: 13px; color: var(--green); font-weight: 600; }
+    .ur .af-lbl, .ur .af-lbl strong { font-family: var(--urdu); font-size: 13px; }
+    .about-list { list-style: none; display: flex; flex-direction: column; gap: 13px; margin: 22px 0 32px; }
+    .about-list li { display: flex; align-items: flex-start; gap: 11px; font-size: 15px; }
+    .ur .about-list li { font-family: var(--urdu); font-size: 15px; }
+    .chk {
+      width: 21px; height: 21px; border-radius: 50%;
+      background: rgba(27,77,62,0.1); color: var(--green);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; flex-shrink: 0; margin-top: 2px;
+    }
+
+    /* ── CONTACT ── */
+    .contact { background: var(--bg-alt); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+    .cinfo p.sub { margin-bottom: 32px; }
+    .clist { display: flex; flex-direction: column; gap: 18px; }
+    .citem { display: flex; align-items: flex-start; gap: 14px; }
+    .cico {
+      width: 46px; height: 46px; border-radius: 10px;
+      background: rgba(27,77,62,0.09);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .citem h4 { font-weight: 600; font-size: 14px; color: var(--green); margin-bottom: 3px; }
+    .citem p { font-size: 13px; color: var(--muted); }
+    .ur .citem h4, .ur .citem p { font-family: var(--urdu); font-size: 14px; }
+
+    .cform {
+      background: #fff; border-radius: var(--r);
+      padding: 34px; box-shadow: var(--shadow-sm);
+    }
+    .cform h3 {
+      font-family: var(--serif); font-size: 22px;
+      color: var(--green); margin-bottom: 22px;
+    }
+    .ur .cform h3 { font-family: var(--urdu); }
+    .fg { margin-bottom: 14px; }
+    .fg label { display: block; font-size: 12px; font-weight: 600; color: var(--text); margin-bottom: 5px; }
+    .ur .fg label { font-family: var(--urdu); font-size: 13px; }
+    .fg input, .fg select, .fg textarea {
+      width: 100%; padding: 11px 14px;
+      border: 1px solid var(--border); border-radius: 8px;
+      font-size: 14px; font-family: inherit; color: var(--text);
+      background: var(--bg); outline: none;
+      transition: border-color var(--ease);
+    }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--green); }
+    .fg textarea { resize: vertical; min-height: 90px; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-fab {
+      position: fixed; bottom: 26px; right: 26px;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 18px rgba(37,211,102,0.45);
+      z-index: 150; transition: transform var(--ease);
+    }
+    .ur .wa-fab { right: auto; left: 26px; }
+    .wa-fab:hover { transform: scale(1.12); }
+    .wa-fab svg { width: 26px; height: 26px; fill: #fff; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--green); color: rgba(255,255,255,0.75); padding: 52px 0 24px; }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px; margin-bottom: 40px;
+    }
+    .fbrand .logo-en { color: #fff; font-size: 18px; }
+    .fbrand p { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 12px; line-height: 1.75; max-width: 300px; }
+    .ur .fbrand p { font-family: var(--urdu); font-size: 15px; }
+    .fcol h4 { font-size: 13px; font-weight: 700; color: #fff; letter-spacing: 0.5px; margin-bottom: 14px; }
+    .ur .fcol h4 { font-family: var(--urdu); font-size: 15px; }
+    .fcol ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .fcol ul li a { font-size: 13px; color: rgba(255,255,255,0.62); transition: color var(--ease); }
+    .fcol ul li a:hover { color: var(--gold); }
+    .ur .fcol ul li a { font-family: var(--urdu); font-size: 14px; }
+    .fbot {
+      border-top: 1px solid rgba(255,255,255,0.14);
+      padding-top: 22px; display: flex;
+      justify-content: space-between; align-items: center;
+      font-size: 12px; color: rgba(255,255,255,0.45);
+    }
+    .ur .fbot { font-family: var(--urdu); font-size: 13px; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 960px) {
+      .hero-grid, .pillars-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .svc-grid { grid-template-columns: 1fr 1fr; }
+      .stats-grid { grid-template-columns: repeat(2,1fr); }
+      .steps { grid-template-columns: repeat(2,1fr); }
+      .steps::before { display: none; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      nav { display: none; }
+      .burger { display: block; }
+    }
+    @media (max-width: 580px) {
+      section { padding: 60px 0; }
+      .svc-grid, .stats-grid, .steps { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .pillars-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="body-root">
+
+<!-- WhatsApp Floating Button -->
+<a class="wa-fab" id="wa-link" href="https://wa.me/923000000000" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- Mobile Nav -->
+<div class="mnav-overlay" id="mnav" onclick="closeMnav(event)">
+  <div class="mnav-panel">
+    <a href="#services" onclick="closeMnavDirect()"><span data-k="nav_svc">Services</span></a>
+    <a href="#about" onclick="closeMnavDirect()"><span data-k="nav_abt">About</span></a>
+    <a href="#process" onclick="closeMnavDirect()"><span data-k="nav_how">How it Works</span></a>
+    <a href="#contact" onclick="closeMnavDirect()"><span data-k="nav_con">Contact</span></a>
+    <div style="margin-top:18px;padding-top:18px;border-top:1px solid #e5e7eb;">
+      <button class="lang-btn" onclick="toggleLang()" style="width:100%;justify-content:center;">
+        🌐 <span id="mlbl">اردو</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <div class="hdr">
+      <a href="#" class="logo">
+        <span class="logo-en">Matab Hakeem Ghulam Hasan</span>
+        <span class="logo-ur">مطب حکیم غلام حسن</span>
+      </a>
+      <nav>
+        <a href="#services" data-k="nav_svc">Services</a>
+        <a href="#about" data-k="nav_abt">About</a>
+        <a href="#process" data-k="nav_how">How it Works</a>
+        <a href="#contact" data-k="nav_con">Contact</a>
+      </nav>
+      <div class="hdr-right">
+        <button class="lang-btn" onclick="toggleLang()">🌐 <span id="dlbl">اردو</span></button>
+        <button class="burger" onclick="openMnav()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge">✦ <span data-k="h_badge">Est. 1965 · Trusted for Generations</span></div>
+        <h1 data-k="h_title">Healing Rooted in <em>Nature & Tradition</em></h1>
+        <p data-k="h_desc">Authentic Hijama cupping therapy and Unani medicine in Gujranwala. Six decades of generational wisdom, combined with modern clinical care.</p>
+        <div class="hero-btns">
+          <a href="https://wa.me/923000000000" target="_blank" class="btn btn-primary">📅 <span data-k="h_book">Book Appointment</span></a>
+          <a href="#services" class="btn btn-outline"><span data-k="h_exp">Explore Services</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="card-stack">
+          <div class="hcard hcard-back"></div>
+          <div class="hcard hcard-main">
+            <div class="ci">🌿</div>
+            <div class="ct" data-k="c1t">Unani Medicine</div>
+            <div class="cs" data-k="c1s">Personalized herbal prescriptions</div>
+            <span class="stag">Herbal</span>
+            <span class="stag">Natural</span>
+          </div>
+          <div class="hcard hcard-float">
+            <div class="ci">🩸</div>
+            <div class="ct" data-k="c2t">Hijama Therapy</div>
+            <div class="cn">60+</div>
+            <div class="cs" data-k="c2s">Years of practice</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div><span class="snum">60+</span><span class="slbl" data-k="st1">Years of Experience</span></div>
+      <div><span class="snum">10k+</span><span class="slbl" data-k="st2">Patients Treated</span></div>
+      <div><span class="snum">3</span><span class="slbl" data-k="st3">Core Therapies</span></div>
+      <div><span class="snum">100%</span><span class="slbl" data-k="st4">Natural Remedies</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="sec-hd">
+      <div class="label" data-k="sv_lbl">Our Services</div>
+      <h2 class="title" data-k="sv_ttl">Three Pillars of Healing</h2>
+      <p class="sub" data-k="sv_sub">Time-tested therapies tailored to your unique constitution and health needs.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-icon">🩸</div>
+        <h3 data-k="s1t">Hijama Cupping</h3>
+        <p data-k="s1d">Traditional wet and dry cupping therapy to improve circulation, detoxify blood, and relieve chronic pain. In-clinic sessions with sterile equipment.</p>
+        <span class="stag-green" data-k="s1g">In-Clinic Only</span>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">🌿</div>
+        <h3 data-k="s2t">Unani Medicine</h3>
+        <p data-k="s2d">Personalized herbal formulations based on your Mizaj (constitution). Each prescription crafted from verified natural ingredients targeting root causes.</p>
+        <span class="stag-green" data-k="s2g">Custom Prescriptions</span>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon">🌱</div>
+        <h3 data-k="s3t">Herbal Consultations</h3>
+        <p data-k="s3d">One-on-one expert consultations to design a bespoke herbal regimen. Available in-clinic and online via WhatsApp.</p>
+        <span class="stag-green" data-k="s3g">Online & In-Person</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUR PILLARS + ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="pillars-grid">
+      <div>
+        <div class="label" data-k="pl_lbl">Our Approach</div>
+        <h2 class="title" data-k="pl_ttl">The Four-Pillar Framework</h2>
+        <p class="sub" data-k="pl_sub">Every treatment decision is guided by four core principles that have stood the test of time.</p>
+        <div class="pillars-cards">
+          <div class="pillar">
+            <div class="pillar-ico">💚</div>
+            <h4 data-k="p1t">Holistic Care</h4>
+            <p data-k="p1d">We treat the whole person — body, mind, and spirit — to restore balance.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-ico">📚</div>
+            <h4 data-k="p2t">Generational Knowledge</h4>
+            <p data-k="p2d">Six decades of herbal wisdom passed down and continuously refined.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-ico">🔬</div>
+            <h4 data-k="p3t">Scientific Integration</h4>
+            <p data-k="p3d">Every herb and protocol rigorously studied and quality-tested.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-ico">🌟</div>
+            <h4 data-k="p4t">Personalized Wellness</h4>
+            <p data-k="p4d">Treatments crafted around your unique constitution and lifestyle.</p>
+          </div>
+        </div>
+      </div>
+      <div class="pillars-panel">
+        <div class="pp-title" data-k="pp_t">A Legacy of Healing</div>
+        <div class="pp-sub" data-k="pp_s">Trusted by families across Gujranwala since 1965</div>
+        <div class="hbadge">
+          <div class="hbadge-ico">🌿</div>
+          <div class="hbadge-txt">
+            <strong data-k="hb1t">Unani Medicine</strong>
+            <span data-k="hb1s">Ancient wisdom, modern application</span>
+          </div>
+        </div>
+        <div class="hbadge">
+          <div class="hbadge-ico">🩸</div>
+          <div class="hbadge-txt">
+            <strong data-k="hb2t">Hijama Therapy</strong>
+            <span data-k="hb2s">Prophet's medicine, proven results</span>
+          </div>
+        </div>
+        <div class="hbadge">
+          <div class="hbadge-ico">🌱</div>
+          <div class="hbadge-txt">
+            <strong data-k="hb3t">Herbal Remedies</strong>
+            <span data-k="hb3s">Natural, pure, and effective</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="sec-hd">
+      <div class="label" data-k="pr_lbl">How it Works</div>
+      <h2 class="title" data-k="pr_ttl">Your Healing Journey</h2>
+      <p class="sub" style="margin:0 auto" data-k="pr_sub">Simple steps to begin your path to natural wellness.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4 data-k="sp1t">Book Appointment</h4>
+        <p data-k="sp1d">Call or WhatsApp us to schedule your consultation at a convenient time.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4 data-k="sp2t">Consultation</h4>
+        <p data-k="sp2d">Hakim conducts a thorough assessment of your Mizaj and health history.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4 data-k="sp3t">Treatment Plan</h4>
+        <p data-k="sp3d">A personalized prescription and therapy plan crafted for your needs.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4 data-k="sp4t">Healing & Follow-up</h4>
+        <p data-k="sp4d">Begin your treatment with regular follow-ups to track your progress.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="cinfo">
+        <div class="label" data-k="ct_lbl">Get in Touch</div>
+        <h2 class="title" data-k="ct_ttl">Visit Us Today</h2>
+        <p class="sub" data-k="ct_sub">Ready to start your healing journey? Reach out and we'll guide you every step of the way.</p>
+        <br/>
+        <div class="clist">
+          <div class="citem"><div class="cico">📍</div><div><h4 data-k="ci1t">Location</h4><p data-k="ci1v">Gujranwala, Punjab, Pakistan</p></div></div>
+          <div class="citem"><div class="cico">📞</div><div><h4 data-k="ci2t">Phone</h4><p>0300-0000000</p></div></div>
+          <div class="citem"><div class="cico">💬</div><div><h4 data-k="ci3t">WhatsApp</h4><p data-k="ci3v">Available for online consultations</p></div></div>
+          <div class="citem"><div class="cico">🕐</div><div><h4 data-k="ci4t">Hours</h4><p data-k="ci4v">Sat–Thu: 9 AM – 6 PM</p></div></div>
+        </div>
+      </div>
+      <div class="cform">
+        <h3 data-k="fm_ttl">Send a Message</h3>
+        <form onsubmit="handleForm(event)">
+          <div class="fg"><label data-k="fm_nm">Full Name</label><input type="text" required /></div>
+          <div class="fg"><label data-k="fm_ph">Phone Number</label><input type="tel" /></div>
+          <div class="fg">
+            <label data-k="fm_sv">Service</label>
+            <select>
+              <option data-k="s1t">Hijama Cupping</option>
+              <option data-k="s2t">Unani Medicine</option>
+              <option data-k="s3t">Herbal Consultations</option>
+            </select>
+          </div>
+          <div class="fg"><label data-k="fm_mg">Message (optional)</label><textarea></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+            <span data-k="fm_sb">Send via WhatsApp</span> 💬
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="fbrand">
+        <div class="logo">
+          <span class="logo-en">Matab Hakeem Ghulam Hasan</span>
+          <span class="logo-ur">مطب حکیم غلام حسن</span>
+        </div>
+        <p data-k="ft_d">Authentic Unani medicine and Hijama therapy rooted in six decades of healing tradition. Serving the people of Gujranwala since 1965.</p>
+      </div>
+      <div class="fcol">
+        <h4 data-k="ft_sv">Services</h4>
+        <ul>
+          <li><a href="#services" data-k="s1t">Hijama Cupping</a></li>
+          <li><a href="#services" data-k="s2t">Unani Medicine</a></li>
+          <li><a href="#services" data-k="s3t">Herbal Consultations</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4 data-k="ft_lk">Quick Links</h4>
+        <ul>
+          <li><a href="#about" data-k="nav_abt">About</a></li>
+          <li><a href="#process" data-k="nav_how">How it Works</a></li>
+          <li><a href="#contact" data-k="nav_con">Contact</a></li>
+          <li><a href="https://app.herbalyards.com" data-k="ft_st">Staff Login</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span data-k="ft_cp">© 2025 Matab Hakeem Ghulam Hasan. All rights reserved.</span>
+      <span data-k="ft_cy">Gujranwala, Pakistan</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const T = {
+  en: {
+    nav_svc:'Services', nav_abt:'About', nav_how:'How it Works', nav_con:'Contact',
+    h_badge:'Est. 1965 · Trusted for Generations',
+    h_title:'Healing Rooted in <em>Nature & Tradition</em>',
+    h_desc:'Authentic Hijama cupping therapy and Unani medicine in Gujranwala. Six decades of generational wisdom, combined with modern clinical care.',
+    h_book:'Book Appointment', h_exp:'Explore Services',
+    c1t:'Unani Medicine', c1s:'Personalized herbal prescriptions',
+    c2t:'Hijama Therapy', c2s:'Years of practice',
+    st1:'Years of Experience', st2:'Patients Treated', st3:'Core Therapies', st4:'Natural Remedies',
+    sv_lbl:'Our Services', sv_ttl:'Three Pillars of Healing',
+    sv_sub:'Time-tested therapies tailored to your unique constitution and health needs.',
+    s1t:'Hijama Cupping',
+    s1d:'Traditional wet and dry cupping therapy to improve circulation, detoxify blood, and relieve chronic pain. In-clinic sessions with sterile equipment.',
+    s1g:'In-Clinic Only',
+    s2t:'Unani Medicine',
+    s2d:'Personalized herbal formulations based on your Mizaj (constitution). Each prescription crafted from verified natural ingredients targeting root causes.',
+    s2g:'Custom Prescriptions',
+    s3t:'Herbal Consultations',
+    s3d:'One-on-one expert consultations to design a bespoke herbal regimen. Available in-clinic and online via WhatsApp.',
+    s3g:'Online & In-Person',
+    pl_lbl:'Our Approach', pl_ttl:'The Four-Pillar Framework',
+    pl_sub:'Every treatment decision is guided by four core principles that have stood the test of time.',
+    p1t:'Holistic Care', p1d:'We treat the whole person — body, mind, and spirit — to restore balance.',
+    p2t:'Generational Knowledge', p2d:'Six decades of herbal wisdom passed down and continuously refined.',
+    p3t:'Scientific Integration', p3d:'Every herb and protocol rigorously studied and quality-tested.',
+    p4t:'Personalized Wellness', p4d:'Treatments crafted around your unique constitution and lifestyle.',
+    pp_t:'A Legacy of Healing', pp_s:'Trusted by families across Gujranwala since 1965',
+    hb1t:'Unani Medicine', hb1s:'Ancient wisdom, modern application',
+    hb2t:'Hijama Therapy', hb2s:"Prophet's medicine, proven results",
+    hb3t:'Herbal Remedies', hb3s:'Natural, pure, and effective',
+    pr_lbl:'How it Works', pr_ttl:'Your Healing Journey',
+    pr_sub:'Simple steps to begin your path to natural wellness.',
+    sp1t:'Book Appointment', sp1d:'Call or WhatsApp us to schedule your consultation at a convenient time.',
+    sp2t:'Consultation', sp2d:'Hakim conducts a thorough assessment of your Mizaj and health history.',
+    sp3t:'Treatment Plan', sp3d:'A personalized prescription and therapy plan crafted for your needs.',
+    sp4t:'Healing & Follow-up', sp4d:'Begin your treatment with regular follow-ups to track your progress.',
+    ct_lbl:'Get in Touch', ct_ttl:'Visit Us Today',
+    ct_sub:"Ready to start your healing journey? Reach out and we'll guide you every step of the way.",
+    ci1t:'Location', ci1v:'Gujranwala, Punjab, Pakistan',
+    ci2t:'Phone', ci3t:'WhatsApp', ci3v:'Available for online consultations',
+    ci4t:'Hours', ci4v:'Sat–Thu: 9 AM – 6 PM',
+    fm_ttl:'Send a Message', fm_nm:'Full Name', fm_ph:'Phone Number',
+    fm_sv:'Service', fm_mg:'Message (optional)', fm_sb:'Send via WhatsApp',
+    ft_d:'Authentic Unani medicine and Hijama therapy rooted in six decades of healing tradition. Serving the people of Gujranwala since 1965.',
+    ft_sv:'Services', ft_lk:'Quick Links', ft_st:'Staff Login',
+    ft_cp:'© 2025 Matab Hakeem Ghulam Hasan. All rights reserved.',
+    ft_cy:'Gujranwala, Pakistan',
+  },
+  ur: {
+    nav_svc:'خدمات', nav_abt:'ہمارے بارے میں', nav_how:'طریقہ کار', nav_con:'رابطہ',
+    h_badge:'قائم ۱۹۶۵ · نسلوں کا اعتماد',
+    h_title:'علاج جو <em>فطرت اور روایت</em> سے جڑا ہے',
+    h_desc:'گوجرانوالہ میں مستند حجامہ اور طب یونانی کا مرکز۔ چھ دہائیوں کی نسلی حکمت، جدید طبی نگہداشت کے ساتھ۔',
+    h_book:'ملاقات بک کریں', h_exp:'خدمات دیکھیں',
+    c1t:'طب یونانی', c1s:'ذاتی جڑی بوٹیوں کے نسخے',
+    c2t:'حجامہ تھراپی', c2s:'سال کا تجربہ',
+    st1:'سال کا تجربہ', st2:'مریض علاج شدہ', st3:'بنیادی علاج', st4:'قدرتی علاج',
+    sv_lbl:'ہماری خدمات', sv_ttl:'شفاء کے تین ستون',
+    sv_sub:'آپ کی مزاج اور صحت کی ضروریات کے مطابق آزمودہ علاج۔',
+    s1t:'حجامہ',
+    s1d:'خون کی گردش بہتر بنانے، زہریلے مادے نکالنے اور دائمی درد سے نجات کے لیے روایتی حجامہ تھراپی۔ جراثیم سے پاک آلات کے ساتھ۔',
+    s1g:'صرف کلینک میں',
+    s2t:'طب یونانی',
+    s2d:'آپ کی مزاج کی بنیاد پر ذاتی جڑی بوٹیوں کے نسخے۔ ہر نسخہ قدرتی اجزاء سے تیار کیا جاتا ہے۔',
+    s2g:'ذاتی نسخہ',
+    s3t:'جڑی بوٹیوں کا مشورہ',
+    s3d:'آپ کی صحت کی ضروریات جاننے اور علاجی نقشہ بنانے کے لیے مشاورت۔ کلینک اور واٹس ایپ پر دستیاب۔',
+    s3g:'آن لائن اور ذاتی',
+    pl_lbl:'ہمارا طریقہ', pl_ttl:'چار ستونی طریقہ علاج',
+    pl_sub:'ہر علاجی فیصلہ چار بنیادی اصولوں کی رہنمائی میں لیا جاتا ہے۔',
+    p1t:'مکمل نگہداشت', p1d:'ہم پورے انسان کا علاج کرتے ہیں — جسم، ذہن اور روح — توازن بحال کرنے کے لیے۔',
+    p2t:'نسلی علم', p2d:'چھ دہائیوں کی جڑی بوٹیوں کی حکمت جو نسل در نسل چلی آ رہی ہے۔',
+    p3t:'سائنسی انضمام', p3d:'ہر جڑی بوٹی اور طریقہ علاج کو سختی سے جانچا جاتا ہے۔',
+    p4t:'ذاتی صحت', p4d:'آپ کی منفرد مزاج اور طرز زندگی کے مطابق علاج۔',
+    pp_t:'شفاء کی میراث', pp_s:'۱۹۶۵ سے گوجرانوالہ کے خاندانوں کا اعتماد',
+    hb1t:'طب یونانی', hb1s:'قدیم حکمت، جدید اطلاق',
+    hb2t:'حجامہ تھراپی', hb2s:'طب نبوی، ثابت شدہ نتائج',
+    hb3t:'جڑی بوٹیوں کے نسخے', hb3s:'قدرتی، خالص اور مؤثر',
+    pr_lbl:'طریقہ کار', pr_ttl:'آپ کا سفر شفاء',
+    pr_sub:'قدرتی صحت کی طرف سفر شروع کرنے کے آسان مراحل۔',
+    sp1t:'ملاقات بک کریں', sp1d:'اپنی آسان وقت پر مشاورت کے لیے فون یا واٹس ایپ کریں۔',
+    sp2t:'مشاورت', sp2d:'حکیم صاحب آپ کی مزاج اور صحت کی تاریخ کا مکمل جائزہ لیں گے۔',
+    sp3t:'علاج کا نقشہ', sp3d:'آپ کی ضروریات کے مطابق ذاتی نسخہ اور علاج کا منصوبہ تیار کیا جائے گا۔',
+    sp4t:'علاج اور فالو اپ', sp4d:'اپنی پیشرفت جانچنے کے لیے باقاعدہ فالو اپ کے ساتھ علاج شروع کریں۔',
+    ct_lbl:'رابطہ کریں', ct_ttl:'آج ہم سے ملیں',
+    ct_sub:'اپنے سفر شفاء کے لیے تیار ہیں؟ ہم آپ کی ہر قدم پر رہنمائی کریں گے۔',
+    ci1t:'مقام', ci1v:'گوجرانوالہ، پنجاب، پاکستان',
+    ci2t:'فون', ci3t:'واٹس ایپ', ci3v:'آن لائن مشاورت کے لیے دستیاب',
+    ci4t:'اوقات', ci4v:'ہفتہ تا جمعرات: صبح ۹ تا شام ۶',
+    fm_ttl:'پیغام بھیجیں', fm_nm:'پورا نام', fm_ph:'فون نمبر',
+    fm_sv:'خدمت', fm_mg:'پیغام (اختیاری)', fm_sb:'واٹس ایپ پر بھیجیں',
+    ft_d:'چھ دہائیوں کی روایت سے جڑی مستند طب یونانی اور حجامہ تھراپی۔ ۱۹۶۵ سے گوجرانوالہ کے لوگوں کی خدمت میں۔',
+    ft_sv:'خدمات', ft_lk:'فوری روابط', ft_st:'عملہ لاگ ان',
+    ft_cp:'© ۲۰۲۵ مطب حکیم غلام حسن۔ جملہ حقوق محفوظ ہیں۔',
+    ft_cy:'گوجرانوالہ، پاکستان',
+  }
+};
+
+let lang = 'en';
+
+function apply() {
+  const isUr = lang === 'ur';
+  document.getElementById('html-root').setAttribute('lang', lang);
+  document.getElementById('html-root').setAttribute('dir', isUr ? 'rtl' : 'ltr');
+  document.getElementById('body-root').classList.toggle('ur', isUr);
+  const lbl = isUr ? 'English' : 'اردو';
+  document.getElementById('dlbl').textContent = lbl;
+  document.getElementById('mlbl').textContent = lbl;
+  document.querySelectorAll('[data-k]').forEach(el => {
+    const v = T[lang][el.getAttribute('data-k')];
+    if (v !== undefined) el.innerHTML = v;
+  });
+}
+
+function toggleLang() { lang = lang === 'en' ? 'ur' : 'en'; apply(); }
+
+function openMnav() {
+  document.getElementById('mnav').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMnav(e) { if (e.target === document.getElementById('mnav')) closeMnavDirect(); }
+function closeMnavDirect() {
+  document.getElementById('mnav').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function handleForm(e) {
+  e.preventDefault();
+  const nm = e.target[0].value, ph = e.target[1].value;
+  const sv = e.target[2].value, mg = e.target[3].value;
+  const txt = encodeURIComponent(`السلام علیکم!\nName: ${nm}\nPhone: ${ph}\nService: ${sv}${mg ? '\nMessage: '+mg : ''}`);
+  window.open(`https://wa.me/923000000000?text=${txt}`, '_blank');
+}
+
+apply();
+</script>
+</body>
+</html>
